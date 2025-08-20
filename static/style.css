@@ -1,0 +1,44 @@
+/* Стили для всего тела страницы */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f8ff;
+    margin: 0;
+    padding: 20px;
+    text-align: center; /* Центрируем все элементы */
+}
+
+/* Стили для заголовка h1 */
+h1 {
+    font-family: 'Verdana', 'Geneva', sans-serif; /* Меняем шрифт */
+    color: #2c3e50;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+/* Стили для параграфа */
+p {
+    font-size: 18px; /* Меняем размер текста */
+    color: #34495e;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto 30px auto; /* Центрируем по горизонтали */
+}
+
+/* Стили для изображения */
+img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin: 20px auto; /* Центрируем изображение */
+    display: block; /* Чтобы margin: auto работал */
+}
+
+/* Контейнер для центрирования всего контента */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}

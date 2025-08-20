@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой первый Flask сайт</title>
+    <!-- Подключаем наш CSS файл -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- Название сайта с тегом h1 -->
+        <h1>Добро пожаловать на мой сайт!</h1>
+
+        <!-- Текст-описание приложения с тегом p -->
+        <p>
+            Это мое первое Flask приложение! Здесь я учусь создавать веб-сайты
+            с помощью Python и Flask. Это увлекательный процесс, который открывает
+            множество возможностей для создания современных веб-приложений.
+        </p>
+
+        <!-- Изображение -->
+        <img src="https://via.placeholder.com/300x200/4CAF50/white?text=Flask+App"
+             alt="Пример изображения для Flask приложения">
+    </div>
+</body>
+</html>
